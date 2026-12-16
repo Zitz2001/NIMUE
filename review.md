@@ -2,6 +2,8 @@
 
 # Four trials in the development of NIMUE
 
+I use AI agents to develop NIMUE. Before I accept a change, I need to know which version an independent reviewer checked. If I have to reconstruct that from several conversations, I’m still doing the coordination myself.
+
 ## The missing run identifier
 
 *September 2026 · Internal test*

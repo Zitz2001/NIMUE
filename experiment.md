@@ -29,4 +29,6 @@ For a comparison on real tasks, I’d hold the model fixed while varying reasoni
 
 The cost I’m most interested in is easy to miss: the time someone spends rebuilding context after a short handoff. I’d record review time, interruptions and rework alongside missed defects, model usage and invoiced cost. If billing data is missing, I’d mark the cost as unknown.
 
+A short brief can move work into a follow-up conversation. I’d count that time too, then check whether reviewers missed more defects. I wouldn’t keep a faster format if it made errors harder to spot.
+
 [Workshop: a request for automatic approval](workshop.md)

@@ -36,6 +36,26 @@ With guidance, the Architect recovered project context from selected files at a 
 
 **Hermes** coordinates agents. **OpenCode** and **Codex** have served as coding tools in supervised work. **Docker Sandboxes (SBX)** provided separate workspaces for worker trials. These tools have not been verified as a single autonomous delivery system.
 
+## Looking after live projects
+
+*Long-term vision · Not available in the prototype*
+
+Once a product ships, the Patron should be able to spend less time chasing updates and more time deciding what needs to change.
+
+### Continuous Maintenance
+
+When something breaks, you’d get a diagnosis and an independently reviewed fix. NIMUE would investigate bug reports, logs and monitoring alerts, then coordinate the repair within the limits you set. Sentry is a possible future integration.
+
+### Remote Engineering
+
+Away from your desk, you could talk through a new requirement with the Architect, inspect a result on your phone and decide whether to accept it or ask for another pass.
+
+### Mission Control
+
+Work could continue across several projects in parallel. One view would show you the results, significant events and decisions waiting for you, so you wouldn’t have to check each project in turn.
+
+> **A future scenario.** On the train, you see two updates in Mission Control. A booking form is ready to preview. In another project, a fix for duplicate invoices has passed independent review. You ask the Architect to prioritise the fix and leave the form for a larger screen.
+
 ## Roadmap
 
 **Current focus.** Connect the Architect’s understanding of an existing project to one approved task and a review of the exact result. Make it possible to resume later without rebuilding the conversation.

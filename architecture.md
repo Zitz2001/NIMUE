@@ -6,58 +6,62 @@
 
 ![A luminous structure takes shape along the lines of a digital blueprint. Gold marks the decisions that belong to a person.](assets/avalon.jpg)
 
-Think of the software project and its development environment as **the construction site**. **The blueprint** is the shared record of the requirements, architecture and plan. When the blueprint changes, the owner should know why. The owner should not have to assign every tool or follow every conversation.
+The construction site is the software project and the environment where the work takes place. The blueprint records the requirements, design and plan. I use Avalon to explain when the owner needs to be involved. An inspector can send faulty work back to a specialist. Changing what the blueprint promises is a decision for the owner.
 
 ## One request, six steps
 
-*Illustrative walkthrough. The example uses fictional notes, not a deployed workflow.*
+This fictional example borrows a discrepancy from a [real review](review.md#whole-minutes). The dialogue and the proposed summary are illustrative.
 
 ### 1. The Patron · Product Owner
 
 Decide what should change, what must stay intact and when the team must ask again.
 
-**Example:** “Make review faster. Keep a person responsible for approval.”
+> “Help us review changes faster. A person still has to approve each one.”
 
 ### 2. The Architect · Design
 
 Turn the goal into a blueprint: requirements, constraints, a design and tests that would show whether it works.
 
-**Example:** Propose a summary that links each claim to its source. Ask before using real requests.
+> Design a short summary that points back to the original notes. Agree on how to flag a contradiction.
 
 ### 3. The Foreman · Coordination
 
 Break the approved plan into assignments. Give each specialist only the context and authority the task needs.
 
-**Example:** Use two fictional notes. Allow a draft only, with no access to the approval system.
+> Give the worker two fictional notes. It can draft a summary but has no access to the approval system.
 
 ### 4. The Craftsmen · Specialist agents
 
 Prepare a change within the agreed limits. Report what changed, what was tested and what remains uncertain.
 
-**Example:** Draft the summary. One note promises whole minutes. Another shows 1.5 minutes.
+> Note A promises whole minutes. Note B gives an example of 1.5 minutes. The draft rounds it to 2.
 
 ### 5. The Inspectors · Independent review
 
 Compare the proposal with the original request and the evidence. Return discrepancies to the team.
 
-**Example:** Reject a draft that quietly rounds 1.5 to 2. It conceals a conflict in the notes.
+> Return the draft. Rounding hides the discrepancy the reviewer needs to see.
 
 ### 6. The Patron · Product Owner
 
 Accept the proposal, request a revision or stop. Deciding to apply a change is a separate choice.
 
-**Example:** Keep the trial on hold until the team agrees what the duration should mean.
+> Ask the team to settle what the function should return before approving the change.
 
-## What sits underneath?
+## The architecture behind the roles
 
 ![A digital coordinator connects the plan, the proposed change and its checks.](assets/orchestrator.jpg)
 
-**Project context.** The prototype can read selected files at a specific version. An answer should identify its sources and acknowledge missing information. Permission to read gives no authority to edit.
+Hermes already coordinates agents. I kept it and concentrated on what a reviewer needs after a task finishes: the original request, the exact change and a record that links both to the same run.
 
-**Coordination.** I chose Hermes, an existing tool for coordinating AI agents, instead of building another scheduler. Python integrations read permitted files and run separately approved tasks. TypeScript checks help connect the records of execution and review. A passing test alone cannot establish that connection.
+The prototype uses Python tools to read selected files at a specific project version. Running a prepared task requires separate permission. TypeScript checks help connect the records of execution and review. The [September trial](review.md#the-missing-run-identifier) exposed a weakness in that link: the software recorded a generic label instead of a run identifier.
 
-**Model choice.** A model can be good at one task and costly or unsuitable for another. Keeping the task definition, permitted data and acceptance criteria separate from the provider makes comparisons possible. Switching providers should never silently widen access to project data. Interchangeability is a design goal, not a claim that every provider works today.
+### Changing providers
 
-**Authority.** The aim is to delegate routine coordination while bringing consequential decisions back to the owner. Stop when the evidence is missing, a limit changes or the proposal conflicts with the request. An accepted proposal does not authorize a release.
+I want to be able to change the model without renegotiating the assignment. The permitted files, acceptance criteria and limits on data sharing should stay with the project. If another provider needs data that the owner hasn’t approved for transfer, the task should stop there. This is a design constraint; I haven’t established that providers are interchangeable.
 
-[See where this mattered in practice](review.md)
+### Accepting work
+
+A reviewer can recommend a change. The owner decides whether to accept it. Applying it to the project or releasing it requires a separate decision.
+
+[Read the field notes](review.md)

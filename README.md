@@ -8,7 +8,7 @@
 
 NIMUE is a software development environment for product owners who want to work with AI agents without managing the handoffs between them. The goal is one conversation with the Architect, from the first idea to a change you can review.
 
-> **Private prototype.** Individual steps have been demonstrated under supervision. The full workflow is still in development.
+> **Working prototype.** Individual steps have been demonstrated under supervision. The full workflow is still in development.
 
 [Architecture](architecture.md) · [Field notes](review.md) · [Research](experiment.md) · [Workshop](workshop.md)
 
@@ -31,6 +31,8 @@ Think of the project as a construction site. The Architect stays in touch with y
 [Follow one request through six steps](architecture.md#one-request-six-steps)
 
 ## What works today
+
+**Technical review.** NIMUE-Core is a separate, private snapshot of the implementation. All 506 selected tests passed across 20 test files. The tests cover individual components, not the full workflow. I can arrange access on request for a technical evaluation.
 
 With guidance, the Architect recovered project context from selected files at a fixed version. In a separate trial, a reviewer caught a mismatch that tests missed. In another, an independent check confirmed that only the requested file changed and its contents matched exactly. [Read the field notes](review.md)
 

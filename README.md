@@ -10,6 +10,8 @@ NIMUE is a software development environment for product owners who want to work 
 
 > **Working prototype.** Individual steps have been demonstrated under supervision. The full workflow is still in development.
 
+**[Technical Preview · Independent Verification](technical-preview/README.md)** — Read the original TypeScript and run five tests to see when a completed task should be held back from review.
+
 [Architecture](architecture.md) · [Field notes](review.md) · [Research](experiment.md) · [Workshop](workshop.md)
 
 ## The Patron and the Architect
